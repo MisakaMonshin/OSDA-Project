@@ -103,12 +103,12 @@ python code/evaluation/CrossDomain_tsne.py
 
 - **VisDA-2017**：http://csr.bu.edu/ftp/visda/2017/multi-source/
 - **DomainNet**：http://ai.bu.edu/M3SDA/
-- **Office-Home**：https://www.hemanthdv.org/officeHomeDataset.html
+- **Office-Home**：https://www.hemanthdv.org/officeHomeDataset.html （仅保留来源说明，本 README 的结果表未覆盖该数据集）
 
 ## 🏆 项目成果
 
 1. **国家发明专利**（已受理）：基于特征解耦与重构辅助的开放集域适应方法及系统
-2. **核心指标全部超额达成**：三大数据集上所有指标超过立项目标
+2. **核心指标超额达成**：在首屏展示的 VisDA 与 DomainNet 两套数据集上，已知类准确率、AUROC 与 H-score 均超过立项目标（Office-Home 数据集仅保留在数据来源说明中，未在此表列出结果）
 3. **完整技术文档**：含结题报告、PPT、评审报告、备答材料
 
 ## 📚 参考文献
@@ -127,7 +127,6 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 
 ## 👥 团队
 
-项目成员：[成员1], [成员2], [成员3]
-指导教师：[导师姓名]
-学校：[学校名称]
+按公开存档脱敏要求，项目成员、指导教师及院校具体名称不在此展示，完整名单与分工以结题归档材料为准。
+
 完成时间：2026年5月
